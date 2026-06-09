@@ -212,7 +212,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -238,7 +238,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "security_apisecret",
 			"type": "string",
 			"default": "",
@@ -409,7 +409,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -435,7 +435,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "security_apisecret",
 			"type": "string",
 			"default": "",
@@ -531,7 +531,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -557,7 +557,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "security_apisecret",
 			"type": "string",
 			"default": "",
@@ -678,7 +678,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -704,7 +704,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "security_apisecret",
 			"type": "string",
 			"default": "",

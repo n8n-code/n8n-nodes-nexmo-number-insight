@@ -53,9 +53,15 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get advanced number insight async, Get advanced number insight sync, Get basic number insight, Get standard number insight |
+<details>
+<summary><b>Default</b> (4 operations)</summary>
+
+- Get Advanced Number Insight async
+- Get Advanced Number Insight sync
+- Get Basic Number Insight
+- Get Standard Number Insight
+
+</details>
 
 ---
 

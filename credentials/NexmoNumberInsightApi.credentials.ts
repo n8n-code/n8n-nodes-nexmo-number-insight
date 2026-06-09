@@ -8,7 +8,7 @@ import type {
 export class NexmoNumberInsightApi implements ICredentialType {
 	name = 'N8nDevNexmoNumberInsightApi';
 
-	displayName = 'nexmo-number-insight API';
+	displayName = 'Nexmo Number Insight API';
 
 	icon: Icon = { light: 'file:../nodes/NexmoNumberInsight/nexmo-number-insight.svg', dark: 'file:../nodes/NexmoNumberInsight/nexmo-number-insight.dark.svg' };
 
@@ -22,7 +22,7 @@ export class NexmoNumberInsightApi implements ICredentialType {
 			default: 'https://api.nexmo.com/ni',
 			required: true,
 			placeholder: 'https://api.nexmo.com/ni',
-			description: 'The base URL of your nexmo-number-insight API server',
+			description: 'The base URL of your Nexmo Number Insight API server',
 		},
 		{
 			displayName: 'API Key',

@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NexmoNumberInsight implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-number-insight',
+		displayName: 'Nexmo Number Insight',
 		name: 'N8nDevNexmoNumberInsight',
 		icon: { light: 'file:./nexmo-number-insight.svg', dark: 'file:./nexmo-number-insight.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Number Insight API delivers real-time intelligence about the validity, reachability and roaming status of a phone number and tells you how to format the number correctly in your application. Th..',
-		defaults: { name: 'nexmo-number-insight' },
+		defaults: { name: 'Nexmo Number Insight' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
